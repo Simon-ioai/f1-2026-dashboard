@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T01:00:00.335Z",
+  "generated_at": "2026-12-08T22:51:39.579Z",
   "snapshot_days": 362,
   "points": [
     {
@@ -18054,7 +18054,7 @@
     },
     {
       "date": "2026-12-08",
-      "fetched_at": "2026-12-08T00:59:59.998Z",
+      "fetched_at": "2026-12-08T22:51:39.137Z",
       "source": "polymarket",
       "bookmakers": 1,
       "byId": {
