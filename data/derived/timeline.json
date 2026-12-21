@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-20T16:33:59.242Z",
-  "snapshot_days": 373,
+  "generated_at": "2026-12-21T20:38:00.233Z",
+  "snapshot_days": 374,
   "points": [
     {
       "date": "2025-12-10",
@@ -18605,6 +18605,56 @@
     {
       "date": "2026-12-20",
       "fetched_at": "2026-12-20T16:33:58.870Z",
+      "source": "polymarket",
+      "bookmakers": 1,
+      "byId": {
+        "norris": {
+          "median": 0,
+          "min": 0,
+          "max": 0.001,
+          "books": 1
+        },
+        "russell": {
+          "median": 0,
+          "min": 0,
+          "max": 0.001,
+          "books": 1
+        },
+        "antonelli": {
+          "median": 1,
+          "min": 0.999,
+          "max": 1,
+          "books": 1
+        },
+        "max_verstappen": {
+          "median": 0,
+          "min": 0,
+          "max": 0.001,
+          "books": 1
+        },
+        "leclerc": {
+          "median": 0,
+          "min": 0,
+          "max": 0.001,
+          "books": 1
+        },
+        "hamilton": {
+          "median": 0,
+          "min": 0,
+          "max": 0.001,
+          "books": 1
+        },
+        "field": {
+          "median": 0,
+          "min": 0,
+          "max": 0.016000000000000007,
+          "books": 1
+        }
+      }
+    },
+    {
+      "date": "2026-12-21",
+      "fetched_at": "2026-12-21T20:37:59.811Z",
       "source": "polymarket",
       "bookmakers": 1,
       "byId": {
